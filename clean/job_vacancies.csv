@@ -5417,129 +5417,171 @@ date,geography,indicator,value
 2026-06,Nunavut,Job vacancies,
 2026-06,Nunavut,Payroll employees,18460.0
 2026-06,Nunavut,Job vacancy rate,
-2026-07,Canada,Job vacancies,507750.0
-2026-07,Canada,Payroll employees,17882080.0
+2026-07,Canada,Job vacancies,507130.0
+2026-07,Canada,Payroll employees,17897450.0
 2026-07,Canada,Job vacancy rate,2.8
-2026-07,Newfoundland and Labrador,Job vacancies,4040.0
-2026-07,Newfoundland and Labrador,Payroll employees,215590.0
-2026-07,Newfoundland and Labrador,Job vacancy rate,1.8
-2026-07,Prince Edward Island,Job vacancies,
-2026-07,Prince Edward Island,Payroll employees,77305.0
-2026-07,Prince Edward Island,Job vacancy rate,
-2026-07,Nova Scotia,Job vacancies,12665.0
-2026-07,Nova Scotia,Payroll employees,466625.0
+2026-07,Newfoundland and Labrador,Job vacancies,4155.0
+2026-07,Newfoundland and Labrador,Payroll employees,210905.0
+2026-07,Newfoundland and Labrador,Job vacancy rate,1.9
+2026-07,Prince Edward Island,Job vacancies,1590.0
+2026-07,Prince Edward Island,Payroll employees,77690.0
+2026-07,Prince Edward Island,Job vacancy rate,2.0
+2026-07,Nova Scotia,Job vacancies,12570.0
+2026-07,Nova Scotia,Payroll employees,468265.0
 2026-07,Nova Scotia,Job vacancy rate,2.6
-2026-07,New Brunswick,Job vacancies,10185.0
-2026-07,New Brunswick,Payroll employees,361185.0
-2026-07,New Brunswick,Job vacancy rate,2.7
-2026-07,Quebec,Job vacancies,115960.0
-2026-07,Quebec,Payroll employees,3984015.0
+2026-07,New Brunswick,Job vacancies,9670.0
+2026-07,New Brunswick,Payroll employees,359455.0
+2026-07,New Brunswick,Job vacancy rate,2.6
+2026-07,Quebec,Job vacancies,115740.0
+2026-07,Quebec,Payroll employees,3990820.0
 2026-07,Quebec,Job vacancy rate,2.8
-2026-07,Ontario,Job vacancies,165935.0
-2026-07,Ontario,Payroll employees,6866270.0
+2026-07,Ontario,Job vacancies,168695.0
+2026-07,Ontario,Payroll employees,6871950.0
 2026-07,Ontario,Job vacancy rate,2.4
-2026-07,Manitoba,Job vacancies,20660.0
-2026-07,Manitoba,Payroll employees,628885.0
+2026-07,Manitoba,Job vacancies,21640.0
+2026-07,Manitoba,Payroll employees,646315.0
 2026-07,Manitoba,Job vacancy rate,3.2
-2026-07,Saskatchewan,Job vacancies,13900.0
-2026-07,Saskatchewan,Payroll employees,534225.0
-2026-07,Saskatchewan,Job vacancy rate,2.5
-2026-07,Alberta,Job vacancies,70860.0
-2026-07,Alberta,Payroll employees,2179305.0
-2026-07,Alberta,Job vacancy rate,3.1
-2026-07,British Columbia,Job vacancies,89545.0
-2026-07,British Columbia,Payroll employees,2506410.0
-2026-07,British Columbia,Job vacancy rate,3.4
-2026-07,Yukon,Job vacancies,985.0
-2026-07,Yukon,Payroll employees,21140.0
-2026-07,Yukon,Job vacancy rate,4.5
-2026-07,Northwest Territories,Job vacancies,1075.0
-2026-07,Northwest Territories,Payroll employees,22360.0
-2026-07,Northwest Territories,Job vacancy rate,4.6
-2026-07,Nunavut,Job vacancies,
-2026-07,Nunavut,Payroll employees,18765.0
-2026-07,Nunavut,Job vacancy rate,
-2026-08,Canada,Job vacancies,529415.0
-2026-08,Canada,Payroll employees,17683660.0
-2026-08,Canada,Job vacancy rate,2.9
-2026-08,Newfoundland and Labrador,Job vacancies,4940.0
-2026-08,Newfoundland and Labrador,Payroll employees,212615.0
-2026-08,Newfoundland and Labrador,Job vacancy rate,2.3
-2026-08,Prince Edward Island,Job vacancies,
-2026-08,Prince Edward Island,Payroll employees,76505.0
-2026-08,Prince Edward Island,Job vacancy rate,
-2026-08,Nova Scotia,Job vacancies,16870.0
-2026-08,Nova Scotia,Payroll employees,490895.0
-2026-08,Nova Scotia,Job vacancy rate,3.3
-2026-08,New Brunswick,Job vacancies,8650.0
-2026-08,New Brunswick,Payroll employees,346930.0
-2026-08,New Brunswick,Job vacancy rate,2.4
-2026-08,Quebec,Job vacancies,121410.0
-2026-08,Quebec,Payroll employees,3909785.0
-2026-08,Quebec,Job vacancy rate,3.0
-2026-08,Ontario,Job vacancies,180460.0
-2026-08,Ontario,Payroll employees,6809245.0
-2026-08,Ontario,Job vacancy rate,2.6
-2026-08,Manitoba,Job vacancies,19430.0
-2026-08,Manitoba,Payroll employees,626200.0
-2026-08,Manitoba,Job vacancy rate,3.0
-2026-08,Saskatchewan,Job vacancies,17365.0
-2026-08,Saskatchewan,Payroll employees,524950.0
-2026-08,Saskatchewan,Job vacancy rate,3.2
-2026-08,Alberta,Job vacancies,78890.0
-2026-08,Alberta,Payroll employees,2178320.0
-2026-08,Alberta,Job vacancy rate,3.5
-2026-08,British Columbia,Job vacancies,77435.0
-2026-08,British Columbia,Payroll employees,2445040.0
-2026-08,British Columbia,Job vacancy rate,3.1
-2026-08,Yukon,Job vacancies,835.0
-2026-08,Yukon,Payroll employees,21565.0
-2026-08,Yukon,Job vacancy rate,3.7
-2026-08,Northwest Territories,Job vacancies,
-2026-08,Northwest Territories,Payroll employees,22360.0
-2026-08,Northwest Territories,Job vacancy rate,
-2026-08,Nunavut,Job vacancies,520.0
-2026-08,Nunavut,Payroll employees,19250.0
+2026-07,Saskatchewan,Job vacancies,14335.0
+2026-07,Saskatchewan,Payroll employees,530100.0
+2026-07,Saskatchewan,Job vacancy rate,2.6
+2026-07,Alberta,Job vacancies,66195.0
+2026-07,Alberta,Payroll employees,2178985.0
+2026-07,Alberta,Job vacancy rate,2.9
+2026-07,British Columbia,Job vacancies,90295.0
+2026-07,British Columbia,Payroll employees,2499580.0
+2026-07,British Columbia,Job vacancy rate,3.5
+2026-07,Yukon,Job vacancies,930.0
+2026-07,Yukon,Payroll employees,22160.0
+2026-07,Yukon,Job vacancy rate,4.0
+2026-07,Northwest Territories,Job vacancies,990.0
+2026-07,Northwest Territories,Payroll employees,22520.0
+2026-07,Northwest Territories,Job vacancy rate,4.2
+2026-07,Nunavut,Job vacancies,325.0
+2026-07,Nunavut,Payroll employees,18710.0
+2026-07,Nunavut,Job vacancy rate,1.7
+2026-08,Canada,Job vacancies,545185.0
+2026-08,Canada,Payroll employees,17650315.0
+2026-08,Canada,Job vacancy rate,3.0
+2026-08,Newfoundland and Labrador,Job vacancies,5285.0
+2026-08,Newfoundland and Labrador,Payroll employees,212955.0
+2026-08,Newfoundland and Labrador,Job vacancy rate,2.4
+2026-08,Prince Edward Island,Job vacancies,1460.0
+2026-08,Prince Edward Island,Payroll employees,76265.0
+2026-08,Prince Edward Island,Job vacancy rate,1.9
+2026-08,Nova Scotia,Job vacancies,17455.0
+2026-08,Nova Scotia,Payroll employees,484430.0
+2026-08,Nova Scotia,Job vacancy rate,3.5
+2026-08,New Brunswick,Job vacancies,8935.0
+2026-08,New Brunswick,Payroll employees,348470.0
+2026-08,New Brunswick,Job vacancy rate,2.5
+2026-08,Quebec,Job vacancies,124020.0
+2026-08,Quebec,Payroll employees,3899610.0
+2026-08,Quebec,Job vacancy rate,3.1
+2026-08,Ontario,Job vacancies,187555.0
+2026-08,Ontario,Payroll employees,6799645.0
+2026-08,Ontario,Job vacancy rate,2.7
+2026-08,Manitoba,Job vacancies,19810.0
+2026-08,Manitoba,Payroll employees,622775.0
+2026-08,Manitoba,Job vacancy rate,3.1
+2026-08,Saskatchewan,Job vacancies,19000.0
+2026-08,Saskatchewan,Payroll employees,520950.0
+2026-08,Saskatchewan,Job vacancy rate,3.5
+2026-08,Alberta,Job vacancies,75090.0
+2026-08,Alberta,Payroll employees,2178695.0
+2026-08,Alberta,Job vacancy rate,3.3
+2026-08,British Columbia,Job vacancies,84210.0
+2026-08,British Columbia,Payroll employees,2443170.0
+2026-08,British Columbia,Job vacancy rate,3.3
+2026-08,Yukon,Job vacancies,855.0
+2026-08,Yukon,Payroll employees,21555.0
+2026-08,Yukon,Job vacancy rate,3.8
+2026-08,Northwest Territories,Job vacancies,990.0
+2026-08,Northwest Territories,Payroll employees,22315.0
+2026-08,Northwest Territories,Job vacancy rate,4.3
+2026-08,Nunavut,Job vacancies,515.0
+2026-08,Nunavut,Payroll employees,19480.0
 2026-08,Nunavut,Job vacancy rate,2.6
-2026-09,Canada,Job vacancies,557160.0
-2026-09,Canada,Payroll employees,17353715.0
+2026-09,Canada,Job vacancies,549770.0
+2026-09,Canada,Payroll employees,17390195.0
 2026-09,Canada,Job vacancy rate,3.1
-2026-09,Newfoundland and Labrador,Job vacancies,6025.0
-2026-09,Newfoundland and Labrador,Payroll employees,209855.0
+2026-09,Newfoundland and Labrador,Job vacancies,6030.0
+2026-09,Newfoundland and Labrador,Payroll employees,210400.0
 2026-09,Newfoundland and Labrador,Job vacancy rate,2.8
-2026-09,Prince Edward Island,Job vacancies,2875.0
-2026-09,Prince Edward Island,Payroll employees,72980.0
+2026-09,Prince Edward Island,Job vacancies,2910.0
+2026-09,Prince Edward Island,Payroll employees,73145.0
 2026-09,Prince Edward Island,Job vacancy rate,3.8
-2026-09,Nova Scotia,Job vacancies,16480.0
-2026-09,Nova Scotia,Payroll employees,446315.0
-2026-09,Nova Scotia,Job vacancy rate,3.6
-2026-09,New Brunswick,Job vacancies,9715.0
-2026-09,New Brunswick,Payroll employees,345390.0
+2026-09,Nova Scotia,Job vacancies,16085.0
+2026-09,Nova Scotia,Payroll employees,447495.0
+2026-09,Nova Scotia,Job vacancy rate,3.5
+2026-09,New Brunswick,Job vacancies,9750.0
+2026-09,New Brunswick,Payroll employees,346180.0
 2026-09,New Brunswick,Job vacancy rate,2.7
-2026-09,Quebec,Job vacancies,119905.0
-2026-09,Quebec,Payroll employees,3839515.0
+2026-09,Quebec,Job vacancies,117660.0
+2026-09,Quebec,Payroll employees,3844830.0
 2026-09,Quebec,Job vacancy rate,3.0
-2026-09,Ontario,Job vacancies,194240.0
-2026-09,Ontario,Payroll employees,6691235.0
+2026-09,Ontario,Job vacancies,193170.0
+2026-09,Ontario,Payroll employees,6708745.0
 2026-09,Ontario,Job vacancy rate,2.8
-2026-09,Manitoba,Job vacancies,23280.0
-2026-09,Manitoba,Payroll employees,610635.0
-2026-09,Manitoba,Job vacancy rate,3.7
-2026-09,Saskatchewan,Job vacancies,17550.0
-2026-09,Saskatchewan,Payroll employees,501125.0
+2026-09,Manitoba,Job vacancies,22150.0
+2026-09,Manitoba,Payroll employees,612230.0
+2026-09,Manitoba,Job vacancy rate,3.5
+2026-09,Saskatchewan,Job vacancies,17755.0
+2026-09,Saskatchewan,Payroll employees,501335.0
 2026-09,Saskatchewan,Job vacancy rate,3.4
-2026-09,Alberta,Job vacancies,78370.0
-2026-09,Alberta,Payroll employees,2161315.0
-2026-09,Alberta,Job vacancy rate,3.5
-2026-09,British Columbia,Job vacancies,86550.0
-2026-09,British Columbia,Payroll employees,2411330.0
-2026-09,British Columbia,Job vacancy rate,3.5
-2026-09,Yukon,Job vacancies,765.0
-2026-09,Yukon,Payroll employees,22485.0
-2026-09,Yukon,Job vacancy rate,3.3
-2026-09,Northwest Territories,Job vacancies,1105.0
-2026-09,Northwest Territories,Payroll employees,22285.0
-2026-09,Northwest Territories,Job vacancy rate,4.7
+2026-09,Alberta,Job vacancies,76415.0
+2026-09,Alberta,Payroll employees,2165970.0
+2026-09,Alberta,Job vacancy rate,3.4
+2026-09,British Columbia,Job vacancies,85960.0
+2026-09,British Columbia,Payroll employees,2415725.0
+2026-09,British Columbia,Job vacancy rate,3.4
+2026-09,Yukon,Job vacancies,640.0
+2026-09,Yukon,Payroll employees,22550.0
+2026-09,Yukon,Job vacancy rate,2.8
+2026-09,Northwest Territories,Job vacancies,940.0
+2026-09,Northwest Territories,Payroll employees,22330.0
+2026-09,Northwest Territories,Job vacancy rate,4.0
 2026-09,Nunavut,Job vacancies,
-2026-09,Nunavut,Payroll employees,19250.0
+2026-09,Nunavut,Payroll employees,19260.0
 2026-09,Nunavut,Job vacancy rate,
+2026-10,Canada,Job vacancies,526610.0
+2026-10,Canada,Payroll employees,17772520.0
+2026-10,Canada,Job vacancy rate,2.9
+2026-10,Newfoundland and Labrador,Job vacancies,4255.0
+2026-10,Newfoundland and Labrador,Payroll employees,202805.0
+2026-10,Newfoundland and Labrador,Job vacancy rate,2.1
+2026-10,Prince Edward Island,Job vacancies,1800.0
+2026-10,Prince Edward Island,Payroll employees,77225.0
+2026-10,Prince Edward Island,Job vacancy rate,2.3
+2026-10,Nova Scotia,Job vacancies,14400.0
+2026-10,Nova Scotia,Payroll employees,467810.0
+2026-10,Nova Scotia,Job vacancy rate,3.0
+2026-10,New Brunswick,Job vacancies,10975.0
+2026-10,New Brunswick,Payroll employees,345725.0
+2026-10,New Brunswick,Job vacancy rate,3.1
+2026-10,Quebec,Job vacancies,118805.0
+2026-10,Quebec,Payroll employees,3953170.0
+2026-10,Quebec,Job vacancy rate,2.9
+2026-10,Ontario,Job vacancies,172345.0
+2026-10,Ontario,Payroll employees,6820020.0
+2026-10,Ontario,Job vacancy rate,2.5
+2026-10,Manitoba,Job vacancies,23720.0
+2026-10,Manitoba,Payroll employees,644520.0
+2026-10,Manitoba,Job vacancy rate,3.5
+2026-10,Saskatchewan,Job vacancies,15300.0
+2026-10,Saskatchewan,Payroll employees,529160.0
+2026-10,Saskatchewan,Job vacancy rate,2.8
+2026-10,Alberta,Job vacancies,73295.0
+2026-10,Alberta,Payroll employees,2174555.0
+2026-10,Alberta,Job vacancy rate,3.3
+2026-10,British Columbia,Job vacancies,88775.0
+2026-10,British Columbia,Payroll employees,2493775.0
+2026-10,British Columbia,Job vacancy rate,3.4
+2026-10,Yukon,Job vacancies,1170.0
+2026-10,Yukon,Payroll employees,22325.0
+2026-10,Yukon,Job vacancy rate,5.0
+2026-10,Northwest Territories,Job vacancies,1470.0
+2026-10,Northwest Territories,Payroll employees,22570.0
+2026-10,Northwest Territories,Job vacancy rate,6.1
+2026-10,Nunavut,Job vacancies,
+2026-10,Nunavut,Payroll employees,18860.0
+2026-10,Nunavut,Job vacancy rate,
